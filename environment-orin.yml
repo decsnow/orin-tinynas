@@ -1,0 +1,11 @@
+name: orin-tinynas
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.24
+  - pip:
+      - onnx>=1.14
+# CUDA: JetPack libcudart via deploy/cuda_runtime.py (ctypes)
+# TensorRT: PYTHONPATH=/usr/lib/python3.10/dist-packages

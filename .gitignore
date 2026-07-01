@@ -1,0 +1,12 @@
+# Artifacts and runtime outputs
+artifacts/
+engines/
+results/
+data/
+.orin_env/
+__pycache__/
+*.plan
+*.calib
+*.pt
+*.pyc
+.DS_Store
