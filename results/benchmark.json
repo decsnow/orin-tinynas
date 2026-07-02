@@ -1,0 +1,16 @@
+[
+  {
+    "engine": "subnet_best_fp16.plan",
+    "top1_accuracy": 0.9203,
+    "mean_latency_ms": 0.9967135889746714,
+    "fps": 1003.2972471346652,
+    "engine_size_bytes": 437620
+  },
+  {
+    "engine": "subnet_best_int8.plan",
+    "top1_accuracy": 0.9186,
+    "mean_latency_ms": 0.9605326407472603,
+    "fps": 1041.089034956725,
+    "engine_size_bytes": 633236
+  }
+]
