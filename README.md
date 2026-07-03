@@ -152,9 +152,17 @@ bash scripts/orin/02_benchmark.sh
 
 
 
-## Team & contact
+## Team member & contact
 
-see [TEAM.md](TEAM.md).
+| Name | Email |
+| ---- | ----- |
+| Liang Zhang |[liangzhang@xidian.edu.cn](mailto:liangzhang@xidian.edu.cn)|
+| Guangming Zhu |[gmzhu@xidian.edu.cn](mailto:gmzhu@xidian.edu.cn)|
+| Peiyi Shen | [pyshen@xidian.edu.cn](mailto:pyshen@xidian.edu.cn) |
+| Johann Li |[me@qinka.pro](mailto:me@qinka.pro)|
+| Xunchi Ma | [xunchi_ma@stu.xidian.edu.cn](mailto:xunchi_ma@stu.xidian.edu.cn) |
+| Wenhui Wei | [25031212119@stu.xidian.edu.cn](mailto:25031212119@stu.xidian.edu.cn) |
+| Kexin Zhang | [25031111104@stu.xidian.edu.cn](mailto:25031111104@stu.xidian.edu.cn) |
 
 ## License
 
